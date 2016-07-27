@@ -6,7 +6,7 @@ in selftest.py or in ipython notebooks.
 ### Add test notebook
 
 To add your test notebook copy it into the regression_tests directory
-and add
+and add the following python code:
 
 `# Trigger interactive or non-interactive depending on command line argument`
 `__RUNIPY__ = sys.argv[0]`
@@ -14,7 +14,10 @@ and add
 `if __RUNIPY__:`  
 `%matplotlib inline`  
 `else:`  
-        `        %pylab nbagg`  
+`%pylab nbagg`  
+
+Then edit the .travis.yml and add your script via
+
 
 ### Add python tests
 
