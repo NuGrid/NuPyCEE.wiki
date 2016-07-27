@@ -24,6 +24,7 @@ That's it!
 
 ### Add python tests
 
-To add a python test
+To add a test function edit the selftest.py
+and add a test class and test functions.
 
  
