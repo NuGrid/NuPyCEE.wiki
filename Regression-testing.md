@@ -12,7 +12,7 @@ and add
 `__RUNIPY__ = sys.argv[0]`
 
 `if __RUNIPY__:`<br />
-`    %matplotlib inline`<br />
+     `%matplotlib inline`<br />
 `else:`<br />
 `    %pylab nbagg`<br />
 
