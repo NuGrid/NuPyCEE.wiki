@@ -8,7 +8,7 @@ in selftest.py or in ipython notebooks.
 To add your test notebook copy it into the regression_tests directory
 and add
 
-# Trigger interactive or non-interactive depending on command line argument
+` Trigger interactive or non-interactive depending on command line argument`
 `__RUNIPY__ = sys.argv[0]`
 
 `if __RUNIPY__:`
