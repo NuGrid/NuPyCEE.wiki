@@ -13,7 +13,7 @@ and add
 
 `if __RUNIPY__:`
 `    %matplotlib inline`
-`else:
+`else:`
 `    %pylab nbagg`
 
 ### Add python tests
