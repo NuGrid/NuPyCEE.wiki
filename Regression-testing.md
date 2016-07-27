@@ -14,7 +14,7 @@ and add
 `if __RUNIPY__:`  
 `%matplotlib inline`  
 `else:`  
-<space>a<space>`%pylab nbagg`  
+⋅⋅⋅`%pylab nbagg`  
 
 ### Add python tests
 
