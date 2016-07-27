@@ -16,8 +16,11 @@ and add the following python code:
 `else:`  
 `%pylab nbagg`  
 
-Then edit the .travis.yml and add your script via
+Then edit the .travis.yml and add in the script section
 
+runipy regression_tests/yournotebookname.ipynb
+
+That's it!
 
 ### Add python tests
 
