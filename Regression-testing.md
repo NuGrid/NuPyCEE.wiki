@@ -11,7 +11,7 @@ and add
 `# Trigger interactive or non-interactive depending on command line argument`
 `__RUNIPY__ = sys.argv[0]`
 
-`if __RUNIPY__:`
+`if __RUNIPY__:`<br />  
 `    %matplotlib inline`
 `else:`
 `    %pylab nbagg`
