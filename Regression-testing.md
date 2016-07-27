@@ -12,7 +12,6 @@ and add
 `__RUNIPY__ = sys.argv[0]`
 
 `if __RUNIPY__:`
-
 `    %matplotlib inline`
 `else:`
 `    %pylab nbagg`
